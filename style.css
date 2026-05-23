@@ -1,0 +1,341 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: #ffffff;
+}
+
+h1 { font-size: 3.5em; }
+h2 { font-size: 2.7em; }
+h3 { font-size: 2em; }
+p  { font-size: 1.25em; }
+ul { list-style: none; }
+li { font-size: 1.25em; }
+
+button {
+    font-size: 1.25em;
+    font-weight: bold;
+    padding: 10px 30px;
+    border-radius: 5px;
+    border: 2px solid rgba(0,0,0,0.3);
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    color: white;
+    background-color: #AA0000;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #C9A84C;
+    color: #0a0a0a;
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.color-acento {
+    color: #C9A84C;
+}
+
+/* HEADER */
+header {
+    background-color: #AA0000;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo {
+    margin: 0;
+    padding: 20px 30px;
+    font-weight: bold;
+    color: #C9A84C;
+    font-size: 1.4em;
+}
+
+header .container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding: 20px;
+}
+
+header a {
+    padding: 5px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #C9A84C;
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: white;
+}
+
+/* HERO */
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    min-height: 90vh;
+    background-image: linear-gradient(
+        0deg,
+        rgba(139, 0, 0, 0.8),
+        rgba(0, 0, 0, 0.5)
+    ), url("jugador-de-los-San-Francisco-49.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    padding: 40px 20px;
+}
+
+#hero h1 {
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+    font-size: clamp(30px, 5vw, 70px);
+}
+
+/* SOMOS LOS MEJORES */
+#somos-los-mejores {
+    padding: 60px 20px;
+    background-color: #1a0000;
+}
+
+#somos-los-mejores .container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#somos-los-mejores .img-container {
+    background-image: url("San-Francisco-49-en-el-super-bowl.jpg");
+    background-size: cover;
+    background-position: center center;
+    height: 400px;
+    width: 500px;
+    border-radius: 15px;
+    border: 3px solid #C9A84C;
+}
+
+#somos-los-mejores .texto {
+    max-width: 500px;
+}
+
+#somos-los-mejores h2 {
+    margin-bottom: 15px;
+}
+
+#somos-los-mejores p {
+    color: #d4d4d4;
+    line-height: 1.8;
+}
+
+/* NOTICIAS */
+#noticias-rumores-sobre-los-san-francisco-49-ers {
+    background-color: #0a0a0a;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#noticias-rumores-sobre-los-san-francisco-49-ers h2 {
+    color: #C9A84C;
+    margin-bottom: 40px;
+}
+
+.programas {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.menu {
+    background-color: #1a0000;
+    border: 2px solid #C9A84C;
+    border-radius: 15px;
+    padding: 40px 30px;
+    min-width: 250px;
+    max-width: 350px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.menu:hover {
+    background-color: #2a0000;
+    transform: translateY(-5px);
+}
+
+.menu h3 {
+    color: #C9A84C;
+    margin-bottom: 15px;
+}
+
+.menu p {
+    color: #d4d4d4;
+    margin-bottom: 20px;
+}
+
+/* ACERCA DE */
+#acerca-de {
+    padding: 60px 20px;
+    background-color: #1a0000;
+}
+
+#acerca-de h2 {
+    color: #C9A84C;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.acerca-grid {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+.foto-autor {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #C9A84C;
+}
+
+#acerca-de p {
+    line-height: 1.8;
+    color: #d4d4d4;
+    max-width: 500px;
+}
+
+/* PRIVACIDAD */
+#privacidad {
+    padding: 60px 20px;
+    background-color: #0a0a0a;
+}
+
+#privacidad h2 {
+    color: #C9A84C;
+    margin-bottom: 20px;
+}
+
+#privacidad p {
+    color: #d4d4d4;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* REDES Y CONTACTO */
+#redes, #contacto {
+    padding: 60px 20px;
+    background-color: #1a0000;
+    text-align: center;
+}
+
+#redes h2, #contacto h2 {
+    color: #C9A84C;
+    margin-bottom: 30px;
+}
+
+#contacto p {
+    color: #d4d4d4;
+    margin-bottom: 20px;
+}
+
+.redes-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-facebook {
+    background: #1877f2;
+    color: white;
+}
+
+.btn-facebook:hover {
+    background: #0d5dbf;
+}
+
+/* FOOTER */
+footer {
+    background-color: #AA0000;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid #C9A84C;
+}
+
+footer p {
+    margin: 0;
+    padding: 12px;
+    color: #C9A84C;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #hero h1 {
+        font-size: 28px;
+    }
+
+    #somos-los-mejores .img-container {
+        width: 100%;
+        height: 250px;
+    }
+
+    .foto-autor {
+        width: 150px;
+        height: 150px;
+    }
+
+    .menu {
+        max-width: 100%;
+        width: 100%;
+    }
+}
